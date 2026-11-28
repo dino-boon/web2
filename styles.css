@@ -81,3 +81,23 @@ nav {
   background-size: cover;
   background-position: center;
    }
+
+
+
+
+
+
+
+
+
+@media screen and (max-width:768px) {
+.burger {
+    display: flex;
+    cursor: pointer;
+  }
+
+  .burger #closeHam {
+    display: none;
+  }
+
+}
