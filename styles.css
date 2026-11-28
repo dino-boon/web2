@@ -8,6 +8,15 @@ h1 {
     font-family: var(--body-font);
 }
 
+
+.fact-holder {
+  display: grid;
+  height: 50vh;
+  grid-template-rows: 50% 50%;
+  grid-template-columns: 50% 50%;
+}
+
+
 p {
     color: white;
     text-align: left;
